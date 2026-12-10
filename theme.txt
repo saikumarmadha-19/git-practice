@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 color = green
+=======
+color = red
+>>>>>>> feature/red
